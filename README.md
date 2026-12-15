@@ -53,9 +53,6 @@ Through this project, I gained practical experience in:
 - Collaborative development and technical coordination.
 - Testing and validating software functionality.
 
-## 📸 Screenshots & Gameplay
-
-Gameplay screenshots and demonstrations will be added here.
 
 ## 🚀 How to Run
 
