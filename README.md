@@ -1,4 +1,4 @@
-## 🎮 DOOM – 2D Action Platformer
+## 🎮   VICE PROJECT DOOM – 2D Action Platformer
 
 A collaborative 2D action-platformer game developed using **C++ and SFML** as part of the Programming Fundamentals course at **FAST-NUCES, Islamabad**.
 
